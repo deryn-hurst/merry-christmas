@@ -4,6 +4,6 @@ body {
   justify-content: center;
 }
 
-img {
+body > img {
   width: 0.95em;
 }
